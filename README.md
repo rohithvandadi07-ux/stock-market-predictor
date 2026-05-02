@@ -31,4 +31,4 @@ streamlit run app.py
 4. See the Actual vs Predicted chart + next day price!
 
 ## 👤 Author
-**Rohith V** | B.Tech AI&DS
+**Rohith V** | [🔗 LinkedIn](https://www.linkedin.com/in/rohithv0507/)
