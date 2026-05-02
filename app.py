@@ -46,7 +46,7 @@ if st.sidebar.button("🚀 Train & Predict"):
 
         last_60 = scaler.transform(df['Close'].values[-60:].reshape(-1, 1)).reshape(1, 60, 1)
         next_price = scaler.inverse_transform(model.predict(last_60))[0][0]
-        last_close = float(df['Close'].values[-1])
+        last_close = float(np.array(df['Close'].values[-1]).flatten()[0])
 
         col1, col2, col3 = st.columns(3)
         col1.metric("📌 Last Close Price", f"${last_close:.2f}")
